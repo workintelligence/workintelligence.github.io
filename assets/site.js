@@ -1,7 +1,7 @@
 (function () {
   // Where early-access requests go. FORM_ENDPOINT: a form service that forwards to the founder's inbox (no address
   // shown on the page). CONTACT_EMAIL: shown only as a fallback when the service can't be reached.
-  var FORM_ENDPOINT = "";
+  var FORM_ENDPOINT = "https://formsubmit.co/ajax/108cd31a78586fd54f1509be04a04451";
   var CONTACT_EMAIL = "";
 
   // Reveal on scroll.
