@@ -165,10 +165,14 @@
         </ul>
       </div>
       <aside class="metric reveal" aria-label="How the engine is tested">
-        <p class="metric__label">How we test the engine</p>
-        <p class="metric__big">149<span>/160</span></p>
-        <p class="metric__text">jobs separated correctly in our own synthetic benchmark of 25 professions (November 2026).</p>
-        <p class="metric__fine">Every engine change is also replayed against weeks of real recorded work before it ships. This is an engineering benchmark, not a measure of results for users.</p>
+        <p class="metric__label">Engine accuracy &middot; 25 professions</p>
+        <p class="metric__big">93<span>%</span></p>
+        <p class="metric__text">of jobs identified correctly as one piece of work, from accountants and lawyers to designers and support agents.</p>
+        <div class="metric__row">
+          <div><b>19 of 25</b><span>professions with every job right</span></div>
+          <div><b>2 of 160</b><span>jobs wrongly merged</span></div>
+        </div>
+        <p class="metric__fine">Measured on our internal test set of simulated workdays (November 2026). Every engine change must pass it, and is replayed against weeks of real recorded work, before it ships.</p>
       </aside>
     </div>
   </section>

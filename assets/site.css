@@ -274,3 +274,8 @@ em { font-style: normal; font-weight: 600; }
   .footer__in p:last-child { margin-left: 0; }
   .stream__steps li { grid-template-columns: 58px minmax(0, 1fr); }
 }
+
+.metric__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.metric__row div { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; }
+.metric__row b { font-size: 20px; letter-spacing: -.02em; font-weight: 600; font-variant-numeric: tabular-nums; }
+.metric__row span { font-size: 13px; color: var(--muted); line-height: 1.35; }
