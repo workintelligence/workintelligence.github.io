@@ -53,7 +53,8 @@
     }).then(function (response) {
       if (!response.ok) throw new Error(String(response.status));
       return response.json();
-    }).then(function () {
+    }).then(function (answer) {
+      if (!answer || String(answer.success) !== "true") throw new Error("not delivered");
       form.reset();
       say("Thank you. We'll be in touch.", "ok");
     }).catch(function () {
