@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Work Intelligence — Product Demo</title>
+<meta name="description" content="A 3-minute demo of Work Intelligence: the real product, shown with made-up sample data.">
+<meta property="og:title" content="Work Intelligence — Product Demo">
+<meta property="og:image" content="poster.jpg">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
+<style>
+  :root { --bg:#f6f5f1; --ink:#16161b; --ink2:#3a3943; --muted:#66656f; --line:#e2dfd8; --accent:#5546d6; color-scheme:light; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f0f12; --ink:#ecebf0; --ink2:#c9c8d1; --muted:#9897a3; --line:#26262d; --accent:#9b8fff; color-scheme:dark; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1180px; margin:0 auto; padding:40px max(16px, env(safe-area-inset-left, 0px)) 56px max(16px, env(safe-area-inset-right, 0px)); }
+  a.brand { display:inline-flex; align-items:center; gap:10px; color:inherit; text-decoration:none; font-weight:600; letter-spacing:-.01em; }
+  .eyebrow { font:500 13px/1 "Geist Mono", monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin:44px 0 14px; }
+  h1 { font-size:clamp(30px, 4.6vw, 52px); line-height:1.06; letter-spacing:-.035em; font-weight:600; margin:0; max-width:20ch; text-wrap:balance; }
+  p.lede { color:var(--ink2); font-size:18px; line-height:1.55; max-width:62ch; margin:18px 0 30px; }
+  video { width:100%; display:block; border-radius:16px; background:#000; border:1px solid var(--line); box-shadow:0 2px 4px rgba(22,22,27,.05), 0 30px 70px -28px rgba(22,22,27,.35); }
+  .note { margin-top:16px; font-size:14px; color:var(--muted); display:flex; flex-wrap:wrap; gap:8px 24px; }
+  .links { margin-top:28px; display:flex; flex-wrap:wrap; gap:12px; }
+  .links a { color:var(--ink); text-decoration:none; border:1px solid var(--line); border-radius:10px; padding:11px 16px; font-weight:500; font-size:15px; }
+  .links a:hover { border-color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="../"><img src="../assets/mark.svg" width="26" height="26" alt="">Work Intelligence</a>
+  <p class="eyebrow">Product demo · 2:51</p>
+  <h1>See how Work Intelligence understands, remembers, improves and automates work.</h1>
+  <p class="lede">The real Windows app, shown on a made-up three-week record of an operations specialist. Every screen is the product as it runs today; the opening animation is an illustration.</p>
+  <video controls playsinline preload="metadata" poster="poster.jpg">
+    <source src="Work_Intelligence_Demo.mp4" type="video/mp4">
+    Your browser cannot play this video. <a href="Work_Intelligence_Demo.mp4">Download the MP4</a>.
+  </video>
+  <div class="note"><span>English narration and subtitles</span><span>Sample data only · no real person’s work</span><span>Automation is in early access</span></div>
+  <div class="links">
+    <a href="../">Website</a>
+    <a href="../deck/Work_Intelligence_Pitch_Deck.pdf">Pitch deck (PDF)</a>
+    <a href="Work_Intelligence_Demo.mp4" download>Download the video (MP4)</a>
+  </div>
+</div>
+</body>
+</html>
